@@ -2,16 +2,22 @@ document.addEventListener('DOMContentLoaded', () => {
     // 1. EVENT ARRAY (MUST CHANGE INTO JSON FILE FOR SIMPLICITY)
     const SAMPLE_EVENTS = [
     { 
-        title: 'Coding and Robotics Club Meeting', 
-        date: '2026-11-06', 
-        color: 'blue', 
-        desc: 'Come to the computer lab to learn about 3d modeling and design your own figure or keychain! Your creations will be printed and distributed after the meeting.' 
+        title: 'Final Day of School', 
+        date: '2026-12-18', 
+        color: 'purple', 
+        desc: 'This has been a great year! Have fun in the english room to watch Project Hail Mary!' 
     },
     { 
-        title: 'Women in STEM Introductory Meeting', 
-        date: '2026-11-05', 
+        title: '3D Print Pick-Up', 
+        date: '2026-12-15', 
+        color: 'blue', 
+        desc: 'If you attended the Coding and Robotics club 3D modeling and printing meeting, please come to room 311 to pick up your prints! If you have any more models to print, or if you did not attend the meeting, submit a model through the Google Classroom and pick it up after the break!' 
+    },
+    { 
+        title: 'First Day of Break!', 
+        date: '2026-12-21', 
         color: 'purple', 
-        desc: 'This meeting is open for all students. This meeting will go over what we do and our plans for the year as well as introducing the other clubs.' 
+        desc: 'It is finally the break for the holidays! Enjoy your time off!' 
     }
 ];
 
