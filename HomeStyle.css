@@ -122,7 +122,11 @@ a:hover {
 
 
 .journal {
-    display: block;
+    display: contents;
+}
+
+.journal .entry:nth-of-type(3) {
+    clear: left;
 }
 
 .entry {
@@ -160,10 +164,6 @@ footer {
     border-top: 2px dashed #231478;
     color: #231478;
     font-size: 0.85em;
-}
-
-.journal .entry:nth-child(3) {
-    clear: both;
 }
 
 @media (max-width: 750px) {
