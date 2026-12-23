@@ -46,14 +46,17 @@ h1 {
     font-weight: bold;
 }
 
+/* Updated to allow wrapping around the sidebar */
 .layout {
-    display: flex;
-    gap: 25px;
+    display: block;
+    overflow: hidden;
 }
 
+/* Floated left with a 25px right margin to match your old flex gap */
 .sidebar {
+    float: left;
     width: 280px;
-    flex-shrink: 0;
+    margin-right: 25px;
 }
 
 .panel {
@@ -116,8 +119,10 @@ a:hover {
     text-transform: uppercase;
     letter-spacing: 1px;
 }
+
+/* Removed flex-grow so entries flow naturally */
 .journal {
-    flex-grow: 1;
+    display: block;
 }
 
 .entry {
@@ -156,9 +161,13 @@ footer {
     font-size: 0.85em;
 }
 
+/* Updated mobile rule to un-float the sidebar on smaller screens */
 @media (max-width: 750px) {
-    .layout { flex-direction: column; }
-    .sidebar { width: auto; }
+    .sidebar { 
+        float: none;
+        width: auto; 
+        margin-right: 0;
+    }
 }
 
 .ProfilePics {
